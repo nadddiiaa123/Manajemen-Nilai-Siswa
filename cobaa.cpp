@@ -10,7 +10,7 @@ int main() {
     float total, rataRata;
 
     // Input jumlah siswa
-    cout << "Masukkan jumlah siswa: ";
+    cout << "Masukkan siswa: ";
     cin >> jumlahSiswa;
 
     // Validasi jumlah siswa
