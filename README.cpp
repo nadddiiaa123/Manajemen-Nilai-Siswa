@@ -10,7 +10,7 @@ int main() {
     float total, rataRata;
 
     // Input jumlah siswa
-    cout << "Masukkan jumlah siswa: ";
+    cout << "git remote add origin https://github.com/nadddiiaa123/cobaa2.gitjumlah siswa: ";
     cin >> jumlahSiswa;
 
     // Validasi jumlah siswa
